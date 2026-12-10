@@ -155,3 +155,135 @@ font-size:2.0em;
     margin-left: auto;
     margin-right: auto;
 }
+
+@font-face {
+	font-family: Arial;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Arial.ttf");
+}
+@font-face {
+	font-family: Helvetica;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Helvetica.ttf");
+}
+@font-face {
+	font-family: Luminari;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Luminari.ttf");
+}
+
+.bostonp1 {
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+
+.bostonp2 {
+margin-top:1em;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+
+.bostonp4 {
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+
+.bostonspan3 {
+font-family:Luminari, sans-serif;
+font-size:1.583333em;
+color:#18191A;
+background-color:#F6F7F900;
+}
+
+.bostonspan2 {
+font-family:Helvetica, sans-serif;
+font-size:1.333333em;
+color:#000000;
+background-color:White;
+}
+
+.bostonspan1 {
+font-size:2.666667em;
+font-family:Arial, sans-serif;
+}
+
+@font-face {
+	font-family: Helvetica;
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/Helvetica.ttf");
+}
+@font-face {
+	font-family: "Khmer MN";
+	font-style: normal;
+	font-weight: normal;
+	src: url("../font/KhmerMN.ttf");
+}
+.redsoxp1 {
+text-align:center;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+
+.redsoxp2 {
+text-align:center;
+margin-top:1em;
+font-weight:normal;
+font-style:normal;
+font-size:1.0em;
+letter-spacing:0;
+}
+
+.redsoxspan1 {
+font-family:Helvetica, sans-serif;
+font-size:2.333333em;
+}
+
+.redsoxspan2 {
+font-family:"Khmer MN", sans-serif;
+font-size:2.0em;
+}
+
+body {
+  background-color: white;
+  color: black;
+}
+
+body {
+  font-family: Georgia, serif;
+}
+
+nav {
+  background-color: black;
+}
+
+.highlight {
+  background-color: #ffffff;
+  border-top: 4px solid green;
+  box-shadow: 2px 2px 6px grey;
+}
+
+footer {
+  background-color: black;
+  color: white;
+}
+
+header h1 {
+  color: green;
+  font-weight: bold;
+}
+
+a {
+  color: green;
+}
